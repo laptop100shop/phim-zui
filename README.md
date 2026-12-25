@@ -55,3 +55,15 @@ Lấy khóa miễn phí tại https://www.themoviedb.org/settings/api. Trang nh�
 | C | Bật tắt phụ đề |
 | < > | Đổi tốc độ |
 | F | Toàn màn hình |
+
+
+## KKPhim provider (Phase 3)
+
+The KKPhim integration is a server-side read-only proxy at `/api/kkphim` and a
+frontend service in `src/lib/kkphim.ts`. TMDB remains the source of movie
+metadata; KKPhim is queried by TMDB ID to discover a matching catalog entry,
+then by slug when full episode details are needed.
+
+No KKPhim API key is required by this integration. The availability of a
+playback URL does not establish redistribution rights; only use streams you
+are authorized to embed or distribute.
